@@ -419,6 +419,10 @@
   "nonprofit",
   "IRS 501(c)(3): Cedars-sinai Medical Center (EIN 951644600)"
  ],
+ "centene management company": [
+  "check",
+  "Closest 501(c)(3) match: Worthington Center Management Company Inc (EIN 550735038); verify"
+ ],
  "center for orthopedic research e": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
@@ -626,6 +630,10 @@
  "emerson": [
   "nonprofit",
   "IRS 501(c)(3): Emerson Church (EIN 581543114)"
+ ],
+ "endeavor health": [
+  "nonprofit",
+  "IRS 501(c)(3): Endeavor Health (EIN 874520691)"
  ],
  "ennoble care": [
   "unknown",
@@ -1379,6 +1387,10 @@
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
+ "oshi health": [
+  "nonprofit",
+  "IRS 501(c)(3): Oshi Center For Health And Social Policy Inc (EIN 474605585)"
+ ],
  "outlier ai": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
@@ -1675,6 +1687,10 @@
   "nonprofit",
   "IRS 501(c)(3): Saic Charitable Foundation (EIN 851763905)"
  ],
+ "saint luke s hospital kansas city": [
+  "unknown",
+  "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
  "salute": [
   "nonprofit",
   "IRS 501(c)(3): Salute Inc (EIN 61718308)"
@@ -1784,6 +1800,10 @@
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
  "smart it frame": [
+  "unknown",
+  "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "smx": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
