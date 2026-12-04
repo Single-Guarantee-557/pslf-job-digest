@@ -1,5 +1,4 @@
 {
- "2026-11-19": [],
  "2026-11-20": [
   {
    "apply": "",
@@ -1063,5 +1062,75 @@
    "url": "https://www.adzuna.com/land/ad/5985894277?se=0qPKhinu8RGRPekY9WNoyQ&utm_medium=api&utm_source=ff485928&v=C2BBA52F346845C1398EC1B63E7BBFF18D2EBBC3"
   }
  ],
- "2026-12-03": []
+ "2026-12-03": [],
+ "2026-12-04": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Spiras Health",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:5989905628",
+   "location": "Chickamauga, Hamilton County",
+   "note": "IRS 501(c)(3): Spire Health Incorporated (EIN 873828800)",
+   "posted": "2026-12-04",
+   "salary": "$61,791 (est.)",
+   "source": "Adzuna",
+   "title": "Licensed Practical Nurse - Chattanooga",
+   "url": "https://www.adzuna.com/details/5989905628?utm_medium=api&utm_source=ff485928"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Spiras Health",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:5989905629",
+   "location": "Nashville, Davidson County",
+   "note": "IRS 501(c)(3): Spire Health Incorporated (EIN 873828800)",
+   "posted": "2026-12-04",
+   "salary": "$76,917 (est.)",
+   "source": "Adzuna",
+   "title": "Licensed Practical Nurse - Nashville Area",
+   "url": "https://www.adzuna.com/details/5989905629?utm_medium=api&utm_source=ff485928"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Curative",
+   "hits": [
+    "hospital"
+   ],
+   "id": "adzuna:5989898549",
+   "location": "Montgomery, Montgomery County",
+   "note": "IRS 501(c)(3): Curative Canines (EIN 842574313)",
+   "posted": "2026-12-04",
+   "salary": "$165,704 (est.)",
+   "source": "Adzuna",
+   "title": "Remote Teleradiology Physician Opportunity - $650K Salary Plus RVU bonus",
+   "url": "https://www.adzuna.com/land/ad/5989898549?se=WP1ASRnw8RGIcuhQ5mYYug&utm_medium=api&utm_source=ff485928&v=F16FB4E42C3F1C91E2F6181916D76263C317DDC4"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Northbay Health",
+   "hits": [
+    "hospital"
+   ],
+   "id": "adzuna:5989896858",
+   "location": "Sacramento, Sacramento County",
+   "note": "IRS 501(c)(3): Northbay Health Advantage (EIN 942495998)",
+   "posted": "2026-12-04",
+   "salary": "$116,591 (est.)",
+   "source": "Adzuna",
+   "title": "Ambulatory Professional Fee and Hospitalist Coder (On-Site, Hybrid, Remote)",
+   "url": "https://www.adzuna.com/land/ad/5989896858?se=dF-jShnw8RGXQbu6L4orWw&utm_medium=api&utm_source=ff485928&v=C03C257432AEBC301B4661B179E613DE815CEF75"
+  }
+ ]
 }

@@ -535,6 +535,10 @@
   "check",
   "Closest 501(c)(3) match: Cruse Of Oil (EIN 911414824); verify"
  ],
+ "curative": [
+  "nonprofit",
+  "IRS 501(c)(3): Curative Canines (EIN 842574313)"
+ ],
  "cvs health": [
   "nonprofit",
   "IRS 501(c)(3): Cvs Health Employee Relief Fund (EIN 274380115)"
@@ -714,6 +718,10 @@
  "ftinc fortrea": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "fullmind": [
+  "check",
+  "Closest 501(c)(3) match: Anna M Fulling Chaplaincy Fund (EIN 66023883); verify"
  ],
  "fuse energy": [
   "unknown",
@@ -1331,6 +1339,10 @@
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
+ "northbay health": [
+  "nonprofit",
+  "IRS 501(c)(3): Northbay Health Advantage (EIN 942495998)"
+ ],
  "ntt data americas": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
@@ -1846,6 +1858,10 @@
  "spinesearch": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "spiras health": [
+  "nonprofit",
+  "IRS 501(c)(3): Spire Health Incorporated (EIN 873828800)"
  ],
  "spotify": [
   "check",
