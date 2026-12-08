@@ -1,59 +1,4 @@
 {
- "2026-11-22": [
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "Brave Health",
-   "hits": [
-    "nurse"
-   ],
-   "id": "adzuna:5975291483",
-   "location": "Jacksonville, Duval County",
-   "note": "IRS 501(c)(3): Brave Health Foundation (EIN 412350364)",
-   "posted": "2026-11-22",
-   "salary": "$174,592 (est.)",
-   "source": "Adzuna",
-   "title": "Psychiatric Nurse Practitioner (PMHNP) - Remote",
-   "url": "https://www.adzuna.com/land/ad/5975291483?se=kkfp0Z_m8RGB-bDIy5dDgQ&utm_medium=api&utm_source=ff485928&v=0B9FA4C9A0D390331CC123F8DF0A72E9E43EA1FF"
-  },
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "LifeBridge Health, Inc.",
-   "hits": [
-    "hospital"
-   ],
-   "id": "adzuna:5975276942",
-   "location": "Owings Mills, Baltimore County",
-   "note": "IRS 501(c)(3): Lifebridge Health Inc (EIN 521402373)",
-   "posted": "2026-11-22",
-   "salary": "$63,853 (est.)",
-   "source": "Adzuna",
-   "title": "Health Information Management Facility Outpatient Coder",
-   "url": "https://www.adzuna.com/land/ad/5975276942?se=0vd91J_m8RGfx_Pr_uTsjg&utm_medium=api&utm_source=ff485928&v=59C20F04788A68096DDB8C4F033DE8A64910B652"
-  }
- ],
- "2026-11-23": [
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "MedWatch",
-   "hits": [
-    "nurse"
-   ],
-   "id": "adzuna:5976455628",
-   "location": "Lake Mary, Seminole County",
-   "note": "IRS 501(c)(3): Medmatch (EIN 392423088)",
-   "posted": "2026-11-23",
-   "salary": "$74,918 (est.)",
-   "source": "Adzuna",
-   "title": "Case Manager / RN (Licensed in all 50 states)",
-   "url": "https://www.adzuna.com/details/5976455628?utm_medium=api&utm_source=ff485928"
-  }
- ],
  "2026-11-24": [
   {
    "apply": "",
@@ -892,6 +837,27 @@
    "source": "Adzuna",
    "title": "Clinic LPN",
    "url": "https://www.adzuna.com/land/ad/5992589699?se=lvbRFKfx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=ff485928&v=E48D7BC2225B74E2B7F05B1C6FF8C71DC5C0BD40"
+  }
+ ],
+ "2026-12-08": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Akron Children's Hospital",
+   "hits": [
+    "nurse",
+    "nursing",
+    "population health"
+   ],
+   "id": "adzuna:5993799458",
+   "location": "North Hill, Summit County",
+   "note": "IRS 501(c)(3): Akron Childrens Hospital Foundation (EIN 237114013)",
+   "posted": "2026-12-07",
+   "salary": "$104,982 (est.)",
+   "source": "Adzuna",
+   "title": "Registered Nurse Care Manager Plus",
+   "url": "https://www.adzuna.com/land/ad/5993799458?se=uPLVEJzy8RGN2fL3nI9OUQ&utm_medium=api&utm_source=ff485928&v=CD4E8A6EB0054B0BF6B1AF767A086C3A104531EE"
   }
  ]
 }

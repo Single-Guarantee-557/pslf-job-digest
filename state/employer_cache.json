@@ -79,6 +79,10 @@
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
+ "akron children s hospital": [
+  "nonprofit",
+  "IRS 501(c)(3): Akron Childrens Hospital Foundation (EIN 237114013)"
+ ],
  "align technology": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
@@ -635,6 +639,10 @@
   "nonprofit",
   "IRS 501(c)(3): Emerson Church (EIN 581543114)"
  ],
+ "emory healthcare": [
+  "check",
+  "Closest 501(c)(3) match: Emory University (EIN 263941348); verify"
+ ],
  "endeavor health": [
   "nonprofit",
   "IRS 501(c)(3): Endeavor Health (EIN 874520691)"
@@ -1130,6 +1138,10 @@
  "labcorp": [
   "nonprofit",
   "IRS 501(c)(3): Labcorp Charitable Foundation (EIN 810587320)"
+ ],
+ "leadling": [
+  "check",
+  "Closest 501(c)(3) match: Leadpink (EIN 832860984); verify"
  ],
  "leidos": [
   "nonprofit",
