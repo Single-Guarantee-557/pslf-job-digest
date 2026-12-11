@@ -1,23 +1,4 @@
 {
- "2026-11-26": [
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "UnitedHealth Group",
-   "hits": [
-    "health data"
-   ],
-   "id": "adzuna:5979985933",
-   "location": "Eden Prairie, Hennepin County",
-   "note": "IRS 501(c)(3): Unitedhealth Group Employee Assistance Fund (EIN 844228060)",
-   "posted": "2026-11-26",
-   "salary": "$86,966 (est.)",
-   "source": "Adzuna",
-   "title": "Clinical Solutions Consultant - PACS - Remote",
-   "url": "https://www.adzuna.com/details/5979985933?utm_medium=api&utm_source=ff485928"
-  }
- ],
  "2026-11-27": [],
  "2026-11-28": [],
  "2026-11-29": [],
@@ -344,5 +325,25 @@
    "url": "https://www.adzuna.com/land/ad/5994967630?se=jrMEGlTz8RGwSdti9t16xA&utm_medium=api&utm_source=ff485928&v=F0051A3386B602D32DE784D348BA1BF0245C57A7"
   }
  ],
- "2026-12-10": []
+ "2026-12-10": [],
+ "2026-12-11": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Care Network",
+   "hits": [
+    "nurse",
+    "nursing"
+   ],
+   "id": "adzuna:5998890876",
+   "location": "Huntington Station, Suffolk County",
+   "note": "IRS 501(c)(3): Care Network (EIN 473158869)",
+   "posted": "2026-12-10",
+   "salary": "$66,696 (est.)",
+   "source": "Adzuna",
+   "title": "Remote MDS Coordinator",
+   "url": "https://www.adzuna.com/land/ad/5998890876?se=_JH-VBf18RGmH6XbWICmJQ&utm_medium=api&utm_source=ff485928&v=D75B42E3622588FEBA390EC5E0A4FE948D64133C"
+  }
+ ]
 }
