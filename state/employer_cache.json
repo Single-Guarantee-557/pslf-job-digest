@@ -31,6 +31,10 @@
   "nonprofit",
   "IRS 501(c)(3): Acc Foundation (EIN 521358578)"
  ],
+ "accendra health": [
+  "nonprofit",
+  "IRS 501(c)(3): Accendra Health Foundation (EIN 862820089)"
+ ],
  "accentcare": [
   "nonprofit",
   "IRS 501(c)(3): Accesscare Inc (EIN 205138597)"
@@ -656,6 +660,10 @@
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
  "edify technologies": [
+  "unknown",
+  "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "eliassen group": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
@@ -1458,6 +1466,10 @@
  "optima medical": [
   "check",
   "Closest 501(c)(3) match: Optimal Medical Foundation Inc (EIN 311697776); verify"
+ ],
+ "oracle": [
+  "nonprofit",
+  "IRS 501(c)(3): Oracle Piano Society (EIN 455577678)"
  ],
  "origence": [
   "nonprofit",
