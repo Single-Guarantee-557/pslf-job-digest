@@ -1,5 +1,4 @@
 {
- "2026-12-03": [],
  "2026-12-04": [
   {
    "apply": "",
@@ -328,5 +327,24 @@
    "url": "https://www.adzuna.com/land/ad/6005805269?se=MHrJxAz58RGqHfzX757Zeg&utm_medium=api&utm_source=ff485928&v=6CC66985B17C315307B9D49027F783AF586FC1A3"
   }
  ],
- "2026-12-17": []
+ "2026-12-17": [],
+ "2026-12-18": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "AccentCare, Inc.",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:6009909983",
+   "location": "Desoto, Dallas",
+   "note": "IRS 501(c)(3): Accesscare Inc (EIN 205138597)",
+   "posted": "2026-12-18",
+   "salary": "$113,374 (est.)",
+   "source": "Adzuna",
+   "title": "Licensed Vocational Nurse",
+   "url": "https://www.adzuna.com/land/ad/6009909983?se=1j2K0QD78RGoC813rKIWTA&utm_medium=api&utm_source=ff485928&v=72F220193C2F38EFD90C5E368F0EC8EF8FAA3CFF"
+  }
+ ]
 }
