@@ -543,6 +543,10 @@
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
+ "comphealth": [
+  "check",
+  "Closest 501(c)(3) match: Comwealth Economic Development Corporation (EIN 201069748); verify"
+ ],
  "comprehensive resources": [
   "nonprofit",
   "IRS 501(c)(3): Comprehensive Housing Resources Inc (EIN 300622312)"
