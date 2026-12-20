@@ -703,6 +703,10 @@
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
+ "essentia health": [
+  "nonprofit",
+  "IRS 501(c)(3): Essentia Health (EIN 200360007)"
+ ],
  "ethos veterinary health": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
@@ -1019,6 +1023,10 @@
   "nonprofit",
   "IRS 501(c)(3): Festa Humana (EIN 813909057)"
  ],
+ "hyatt": [
+  "nonprofit",
+  "IRS 501(c)(3): Hyatt Foundation (EIN 362981565)"
+ ],
  "hyland": [
   "nonprofit",
   "IRS 501(c)(3): Hyland Hills Foundation (EIN 841216494)"
@@ -1078,6 +1086,10 @@
  "innovative product achievements": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "inova": [
+  "nonprofit",
+  "IRS 501(c)(3): Inova Health Care Services (EIN 540620889)"
  ],
  "insight global": [
   "nonprofit",
@@ -1683,6 +1695,10 @@
   "nonprofit",
   "IRS 501(c)(3): Quince Productions (EIN 271727352)"
  ],
+ "r1 rcm": [
+  "unknown",
+  "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
  "radias health": [
   "check",
   "Closest 501(c)(3) match: Radiant Health Wellness (EIN 911624961); verify"
@@ -1866,6 +1882,10 @@
  "second front systems": [
   "unknown",
   "No 501(c)(3) match found; verify with the PSLF Help Tool"
+ ],
+ "sedgwick": [
+  "nonprofit",
+  "IRS 501(c)(3): Sedgwick Jailhouse Museum (EIN 821382090)"
  ],
  "seismic": [
   "nonprofit",
@@ -2134,6 +2154,10 @@
  "temu": [
   "check",
   "Closest 501(c)(3) match: The Tem-bel Club Inc (EIN 742282630); verify"
+ ],
+ "tenavistaffing": [
+  "unknown",
+  "No 501(c)(3) match found; verify with the PSLF Help Tool"
  ],
  "themesoft": [
   "unknown",
