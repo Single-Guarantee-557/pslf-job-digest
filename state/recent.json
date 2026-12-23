@@ -1,42 +1,4 @@
 {
- "2026-12-08": [
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "Akron Children's Hospital",
-   "hits": [
-    "nurse",
-    "nursing",
-    "population health"
-   ],
-   "id": "adzuna:5993799458",
-   "location": "North Hill, Summit County",
-   "note": "IRS 501(c)(3): Akron Childrens Hospital Foundation (EIN 237114013)",
-   "posted": "2026-12-07",
-   "salary": "$104,982 (est.)",
-   "source": "Adzuna",
-   "title": "Registered Nurse Care Manager Plus",
-   "url": "https://www.adzuna.com/land/ad/5993799458?se=uPLVEJzy8RGN2fL3nI9OUQ&utm_medium=api&utm_source=ff485928&v=CD4E8A6EB0054B0BF6B1AF767A086C3A104531EE"
-  },
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "AccentCare, Inc.",
-   "hits": [
-    "nurse"
-   ],
-   "id": "adzuna:5994967630",
-   "location": "Wesley Chapel, Pasco County",
-   "note": "IRS 501(c)(3): Accesscare Inc (EIN 205138597)",
-   "posted": "2026-12-08",
-   "salary": "$67,263 (est.)",
-   "source": "Adzuna",
-   "title": "Hospice Nurse LPN Continuous Care NIGHTS PRN",
-   "url": "https://www.adzuna.com/land/ad/5994967630?se=jrMEGlTz8RGwSdti9t16xA&utm_medium=api&utm_source=ff485928&v=F0051A3386B602D32DE784D348BA1BF0245C57A7"
-  }
- ],
  "2026-12-10": [],
  "2026-12-11": [
   {
@@ -397,5 +359,166 @@
   }
  ],
  "2026-12-21": [],
- "2026-12-22": []
+ "2026-12-22": [],
+ "2026-12-23": [
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "population health"
+   ],
+   "id": "nyc:816520",
+   "location": "34-33 Junction Blvd Queens",
+   "note": "NYC agency \u00b7 Job ID 816520",
+   "posted": "2026-12-21",
+   "salary": "$62,868 \u2013 $86,000",
+   "source": "NYC Jobs",
+   "title": "Clinic Manager, Bureau of Public Health Clinics",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=816520"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "population health"
+   ],
+   "id": "nyc:698355",
+   "location": "30-30 47TH AVE",
+   "note": "NYC agency \u00b7 Job ID 698355",
+   "posted": "2026-12-21",
+   "salary": "$79 /hr",
+   "source": "NYC Jobs",
+   "title": "School Health Field Physician, Bureau of School Health",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=698355"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "equity",
+    "population health"
+   ],
+   "id": "nyc:803736",
+   "location": "42-09 28th Street",
+   "note": "NYC agency \u00b7 Job ID 803736",
+   "posted": "2026-12-21",
+   "salary": "$54,799 \u2013 $63,019",
+   "source": "NYC Jobs",
+   "title": "Disease Intervention Specialist",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=803736"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "population health"
+   ],
+   "id": "nyc:776235",
+   "location": "30-30 47TH AVE",
+   "note": "NYC agency \u00b7 Job ID 776235",
+   "posted": "2026-12-21",
+   "salary": "$92 \u2013 $99 /hr",
+   "source": "NYC Jobs",
+   "title": "School Health Physician, Bureau of School Health",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=776235"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "equity",
+    "population health"
+   ],
+   "id": "nyc:808482",
+   "location": "125 Worth Street, Nyc",
+   "note": "NYC agency \u00b7 Job ID 808482",
+   "posted": "2026-12-21",
+   "salary": "$50,206 \u2013 $57,737",
+   "source": "NYC Jobs",
+   "title": "Clearance Administrator",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=808482"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "health data",
+    "hospital"
+   ],
+   "id": "nyc:806832",
+   "location": "42-09 28th Street",
+   "note": "NYC agency \u00b7 Job ID 806832",
+   "posted": "2026-12-21",
+   "salary": "$18 /hr",
+   "source": "NYC Jobs",
+   "title": "College Aide, Bureau of Immunization",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=806832"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "nurse",
+    "population health"
+   ],
+   "id": "nyc:789961",
+   "location": "30-30 47TH AVE",
+   "note": "NYC agency \u00b7 Job ID 789961",
+   "posted": "2026-12-21",
+   "salary": "$92 \u2013 $99 /hr",
+   "source": "NYC Jobs",
+   "title": "Supervising Physician, Bureau of School Health",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=789961"
+  },
+  {
+   "apply": "",
+   "category": "government",
+   "closes": "19-FEB-202",
+   "employer": "Dept Of Health/Mental Hygiene",
+   "hits": [
+    "nurse",
+    "equity",
+    "population health"
+   ],
+   "id": "nyc:789824",
+   "location": "30-30 47TH AVE",
+   "note": "NYC agency \u00b7 Job ID 789824",
+   "posted": "2026-12-21",
+   "salary": "$92 \u2013 $99 /hr",
+   "source": "NYC Jobs",
+   "title": "Supervising Physician, High School Program, Bureau of School Health",
+   "url": "https://cityjobs.nyc.gov/jobs?keyword=789824"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Cardinal Health",
+   "hits": [
+    "population health"
+   ],
+   "id": "adzuna:6018579565",
+   "location": "Concord, Merrimack County",
+   "note": "IRS 501(c)(3): Cardinal Health Foundation (EIN 311746458)",
+   "posted": "2026-12-23",
+   "salary": "$178,462 (est.)",
+   "source": "Adzuna",
+   "title": "Scientist III, Medical Writing (Urology)",
+   "url": "https://www.adzuna.com/land/ad/6018579565?se=zDwd-ff-8RG_BNjs55Wxaw&utm_medium=api&utm_source=ff485928&v=A17430D5077717FCF49FDDF27217C1DEB9F81FE2"
+  }
+ ]
 }
