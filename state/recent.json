@@ -1,24 +1,4 @@
 {
- "2026-12-11": [
-  {
-   "apply": "",
-   "category": "nonprofit",
-   "closes": "",
-   "employer": "Care Network",
-   "hits": [
-    "nurse",
-    "nursing"
-   ],
-   "id": "adzuna:5998890876",
-   "location": "Huntington Station, Suffolk County",
-   "note": "IRS 501(c)(3): Care Network (EIN 473158869)",
-   "posted": "2026-12-10",
-   "salary": "$66,696 (est.)",
-   "source": "Adzuna",
-   "title": "Remote MDS Coordinator",
-   "url": "https://www.adzuna.com/land/ad/5998890876?se=_JH-VBf18RGmH6XbWICmJQ&utm_medium=api&utm_source=ff485928&v=D75B42E3622588FEBA390EC5E0A4FE948D64133C"
-  }
- ],
  "2026-12-12": [
   {
    "apply": "",
@@ -607,6 +587,76 @@
    "source": "Adzuna",
    "title": "Workers Compensation Telephonic Nurse Case Manager (Remote - Pacific Standard Business Hours)",
    "url": "https://www.adzuna.com/details/6020962265?utm_medium=api&utm_source=ff485928"
+  }
+ ],
+ "2026-12-26": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Prisma Health",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:6021940539",
+   "location": "Greenville, Greenville County",
+   "note": "IRS 501(c)(3): Prisma Health (EIN 822595551)",
+   "posted": "2026-12-26",
+   "salary": "$117,890 (est.)",
+   "source": "Adzuna",
+   "title": "Prisma Health Cardiology-Advanced Heart Failure Cardiologist",
+   "url": "https://www.adzuna.com/land/ad/6021940539?se=zDmCh0sB8hG9T98GgRMdPQ&utm_medium=api&utm_source=ff485928&v=5846D9B0E1D588840EB033254AA3AA5D0E9E95FA"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Destination Careers",
+   "hits": [
+    "hospital"
+   ],
+   "id": "adzuna:6021921103",
+   "location": "New York City, New York",
+   "note": "IRS 501(c)(3): Destination Dakota Legal Careers Inc (EIN 992351011)",
+   "posted": "2026-12-26",
+   "salary": "$45,000 \u2013 $65,000",
+   "source": "Adzuna",
+   "title": "Hospitality Customer Service \u2013 Hotel Reservations Remote",
+   "url": "https://www.adzuna.com/details/6021921103?utm_medium=api&utm_source=ff485928"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Destination Careers",
+   "hits": [
+    "hospital"
+   ],
+   "id": "adzuna:6021917536",
+   "location": "Seattle, King County",
+   "note": "IRS 501(c)(3): Destination Dakota Legal Careers Inc (EIN 992351011)",
+   "posted": "2026-12-26",
+   "salary": "$45,000 \u2013 $65,000",
+   "source": "Adzuna",
+   "title": "Hospitality Customer Service \u2013 Hotel Reservations (Remote)",
+   "url": "https://www.adzuna.com/details/6021917536?utm_medium=api&utm_source=ff485928"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "Destination Careers",
+   "hits": [
+    "hospital"
+   ],
+   "id": "adzuna:6021915508",
+   "location": "Baltimore, Baltimore County",
+   "note": "IRS 501(c)(3): Destination Dakota Legal Careers Inc (EIN 992351011)",
+   "posted": "2026-12-26",
+   "salary": "$40,000 \u2013 $70,000",
+   "source": "Adzuna",
+   "title": "Remote - Customer Care \u2013 Travel & Hospitality",
+   "url": "https://www.adzuna.com/details/6021915508?utm_medium=api&utm_source=ff485928"
   }
  ]
 }
