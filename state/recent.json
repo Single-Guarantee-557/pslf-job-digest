@@ -1,5 +1,4 @@
 {
- "2026-12-13": [],
  "2026-12-14": [],
  "2026-12-15": [
   {
@@ -640,5 +639,24 @@
    "url": "https://www.adzuna.com/details/6021915508?utm_medium=api&utm_source=ff485928"
   }
  ],
- "2026-12-27": []
+ "2026-12-27": [],
+ "2026-12-28": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "One Medical",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:6023763932",
+   "location": "Pioneer Square, King County",
+   "note": "IRS 501(c)(3): One Medal (EIN 934966093)",
+   "posted": "2026-12-28",
+   "salary": "$128,252 (est.)",
+   "source": "Adzuna",
+   "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont (SEATTLE)",
+   "url": "https://www.adzuna.com/land/ad/6023763932?se=WBOb_gMD8hGpV4Cz6beofg&utm_medium=api&utm_source=ff485928&v=28423272E3F3E88B28094802D106059A3C18A2B0"
+  }
+ ]
 }
