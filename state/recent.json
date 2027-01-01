@@ -1,5 +1,4 @@
 {
- "2026-12-17": [],
  "2026-12-18": [
   {
    "apply": "",
@@ -781,5 +780,41 @@
    "url": "https://www.adzuna.com/details/6025826381?utm_medium=api&utm_source=ff485928"
   }
  ],
- "2026-12-31": []
+ "2026-12-31": [],
+ "2027-01-01": [
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "CVS Health",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:6028540044",
+   "location": "Erskine, Passaic County",
+   "note": "IRS 501(c)(3): Cvs Health Employee Relief Fund (EIN 274380115)",
+   "posted": "2027-01-01",
+   "salary": "$66,575 \u2013 $142,576",
+   "source": "Adzuna",
+   "title": "Case Manager Registered Nurse - Field in Passaic & Surrounding Counties, NJ",
+   "url": "https://www.adzuna.com/land/ad/6028540044?se=-sEPtBIG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=ff485928&v=E6CF7B976D99174B3801DED36EEC5A290708B228"
+  },
+  {
+   "apply": "",
+   "category": "nonprofit",
+   "closes": "",
+   "employer": "CVS Health",
+   "hits": [
+    "nurse"
+   ],
+   "id": "adzuna:6028540042",
+   "location": "Trenton, Mercer County",
+   "note": "IRS 501(c)(3): Cvs Health Employee Relief Fund (EIN 274380115)",
+   "posted": "2027-01-01",
+   "salary": "$66,575 \u2013 $142,576",
+   "source": "Adzuna",
+   "title": "Case Manager Registered Nurse - Field in Passaic & Surrounding Counties, NJ",
+   "url": "https://www.adzuna.com/land/ad/6028540042?se=-sEPtBIG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=ff485928&v=48087111A4E934DA5F4652764497B6CA3A318778"
+  }
+ ]
 }
